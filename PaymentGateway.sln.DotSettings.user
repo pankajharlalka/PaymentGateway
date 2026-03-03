@@ -1,0 +1,16 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b0edeb4a_002D0f66_002D4b25_002Dbf8c_002Daa56f7f1010b/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Process_ValidCvv_Processes" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::3A92D8D6-0359-4752-91AE-D8A59622518A::net8.0::PaymentGateway.Api.UnitTests.PaymentValidationTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::3A92D8D6-0359-4752-91AE-D8A59622518A::net8.0::PaymentGateway.Api.UnitTests.PaymentRepositoryTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::3A92D8D6-0359-4752-91AE-D8A59622518A::net8.0::PaymentGateway.Api.UnitTests.PaymentResponseTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::3A92D8D6-0359-4752-91AE-D8A59622518A::net8.0::PaymentGateway.Api.UnitTests.PaymentsRepositoryTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::31435FBA-530F-45C9-B5BC-863B43FA89CC::net8.0::PaymentGateway.Api.IntegrationTests.PaymentsControllerTests.CreateAndRetrievePayment_Successfully&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::31435FBA-530F-45C9-B5BC-863B43FA89CC::net8.0::PaymentGateway.Api.IntegrationTests.PaymentsControllerTests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=e7bd74b0_002Dcb05_002D481c_002D8c8b_002Da15233167868/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="PaymentValidationTests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::3A92D8D6-0359-4752-91AE-D8A59622518A::net8.0::PaymentGateway.Api.UnitTests.PaymentValidationTests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
